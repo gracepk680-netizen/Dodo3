@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dodo3 - Date Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🗓️ Date Calculator</h1>
+            <p class="subtitle">Calculate the difference between two dates</p>
+        </header>
+
+        <main>
+            <div class="calculator">
+                <div class="input-group">
+                    <label for="startDate">Start Date:</label>
+                    <input type="date" id="startDate" class="date-input">
+                </div>
+
+                <div class="input-group">
+                    <label for="endDate">End Date:</label>
+                    <input type="date" id="endDate" class="date-input">
+                </div>
+
+                <button id="calculateBtn" class="calculate-btn">Calculate Difference</button>
+
+                <div id="result" class="result hidden">
+                    <div class="result-item">
+                        <span class="result-label">Days (including end date):</span>
+                        <span class="result-value" id="daysResult">-</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="result-label">Weeks:</span>
+                        <span class="result-value" id="weeksResult">-</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="result-label">Months (approx):</span>
+                        <span class="result-value" id="monthsResult">-</span>
+                    </div>
+                </div>
+
+                <div id="error" class="error hidden"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Dodo3 - Date Calculator | Calculate dates with ease</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
